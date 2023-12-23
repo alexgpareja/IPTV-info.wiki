@@ -151,5 +151,6 @@ Ejemplos:
 Y finalmente la URL del canal donde está emitiendo. 
 
 
-
+## Plantilla editable
+https://github.com/alexgpareja/IPTV-info/blob/main/Plantilla_Iptv.m3u8
 
