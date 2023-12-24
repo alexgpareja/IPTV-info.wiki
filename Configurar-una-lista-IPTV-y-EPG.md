@@ -22,6 +22,7 @@ Por obvias razones, en esta guía yo no voy a ofrecer ningún link a ninguna lis
 * EPG: "Electronic Program Guide" (Guía Electrónica de Programación) en inglés. Es un servicio que proporciona información sobre la programación de canales de televisión y radio. Lo que vendría siendo el teletexto de toda la vida, pero para nuestra lista.
 
 ### Fuentes de Contenido IPTV
+
 Actualmente en España hay una iniciativa, dirigida por @LaQuay en la que se ofrecen diversos canales de la TDT española de forma LEGAL y GRATUITA. Podéis echar un vistazo aquí si os interesa saber más del tema, o conseguir vuestra primera lista IPTV.
 https://github.com/LaQuay/TDTChannels
 
@@ -69,6 +70,7 @@ EJEMPLO DE LO QUE TE PUEDES ENCONTRAR:
 #EXTINF:-1 tvg-id="TVE", tvg-name="La 1", group-title="TDT", tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/TVE.png", La 1
 
 urldelcanalemitiendo
+
 #EXTINF:-1 tvg-id="La2", tvg-name="La 2", group-title="TDT", tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/TVE.png", La 2
 
 urldelcanal2emitiendo
