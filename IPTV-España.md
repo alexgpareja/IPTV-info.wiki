@@ -154,3 +154,54 @@ Y finalmente la URL del canal donde está emitiendo.
 ## Plantilla editable
 https://github.com/alexgpareja/IPTV-info/blob/main/Plantilla_Iptv.m3u8
 
+# EPG
+
+Perfecto, ya tengo mi lista de canales IPTV a mi gusto, ordenada como quiero y sin mil canales que no me interesan, pero no me sale la guía, quiero saber que estan dando en cada canal...
+
+Eso es por que falta configurar correctamente el EPG. Puede ocurrir que depende de donde obtengas la lista no te venga ningún EPG, o solo de algunos canales. Vamos a ver como podemos configurarla.
+
+## Crear mi propia EPG
+
+Aquí lo cierto es que no puedo ayudar demasiado, ya que no he se bien como crear una propia. El problema de las listas EPG es que aun que sean archivos XML, tienes que configurarlas para que cada cierto tiempo vayan actualizando los datos de los programas a emitir, para eso es necesario instalar cosas, etc
+
+Si quieres investigar más sobre el tema, prueba a buscar acerca de Webgrabplus, o en https://github.com/iptv-org/epg también puedes ver como crear un mini programa con nodejs para obtener los datos de las guias. 
+
+## De donde saco la información de la programación
+
+Existen varias páginas en las que puedes ver la programación diaria de los canales de televisión. Por lo personal yo recomiendo la de https://www.movistarplus.es/programacion-tv ya que tiene todos los canales de España que nos suelen interesar. (También saco de aquí las url de las fotos de cada canal).
+
+## Utilizar EPG de internet
+
+Está es la opción más fácil y viable si no quieres instalar nada ni tener que ir toqueteando. Pero si nadie te explica puede parecerte algo complicado, sobre todo si después de cargar la guía resulta que sigue sin aparecer la info de los canales (problema que me ocurrió a mi).
+
+Cual es la solución (que parece funcionar)? Pues es más fácil de lo que parece. Os acordais cuando anteriormente creando la lista IPTV poniamos un atributo llamado _**tvg-id**_. Bien, pues este id tiene que ser igual (tocará editarlo en nuestra lista probablemente) al id que aparece en la lista EPG. 
+
+La estructura del EPG es la siguiente:
+
+`<?xml version="1.0" encoding="UTF-8"?>`
+
+`<tv generator-info-name="WebGrab+Plus/w MDB &amp; REX Postprocess -- version V2.1.11.0 -- Jan van Straaten" generator-info-url="http://www.webgrabplus.com">`
+
+  `<channel id="LA 1">`
+    `<display-name lang="es">LA 1</display-name>`
+    `<icon src="https://www.movistarplus.es/recorte/m-NEO/canal/TVE.png" />`
+    `<url>http://www.movistarplus.es</url>`
+  `</channel>`
+
+Pues esa etiqueta: channel id="LA 1", es la que nos indica el id que debe tener el canal en nuestra lista iptv. (Por si acaso yo también lo pongo igual en el tvg-name, aunque no debería ser necesario).
+
+## Algunas listas EPG actualizadas
+
+https://raw.githubusercontent.com/dracohe/CARLOS/master/guide_IPTV.xml (yo ando usando esta)
+https://raw.githubusercontent.com/dracohe/SMARTIPTV/master/guide.xml
+
+Podeis mirar más aquí: https://www.pluginsxbmc.com/2019/10/guias-epg-actualizadas.html
+
+# Webgrafia y fuentes
+
+https://github.com/iptv-org/epg
+https://github.com/LaQuay/TDTChannels
+https://www.lonasdigital.com/threads/estructura-de-una-lista-m3u-para-iptv.73021/
+https://www.movistarplus.es/programacion-tv
+https://www.pluginsxbmc.com/2019/10/guias-epg-actualizadas.html
+https://raw.githubusercontent.com/dracohe/CARLOS/master/guide_IPTV.xml
